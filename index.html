@@ -1,40 +1,138 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inicio | DocuDrive Chile</title>
-<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Organiza tus documentos vehiculares y recibe recordatorios de vencimiento con DocuDrive Chile.">
+  <meta name="theme-color" content="#0f2547">
+  <title>DocuDrive Chile | Tu documentación siempre al día</title>
+  <link rel="icon" href="docudrive-icon.png">
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
-<header>
-<h1>DocuDrive Chile</h1>
-<p>Tu documentación siempre al día</p>
-</header>
-<nav>
-<a href="index.html">Inicio</a>
-<a href="privacy.html">Privacidad</a>
-<a href="delete-account.html">Eliminar cuenta</a>
-</nav>
-<main>
 
-<h2>Bienvenido a DocuDrive Chile</h2>
-<p>Organiza tus documentos vehiculares y recibe recordatorios
-antes de sus vencimientos.</p>
-<h3>Información y soporte</h3>
-<p>Consulta cómo tratamos tus datos personales y cómo puedes
-solicitar la eliminación de tu cuenta.</p>
-<p><a class="button" href="privacy.html">
-Política de privacidad</a></p>
-<p><a class="button" href="delete-account.html">
-Eliminar mi cuenta</a></p>
-<h3>Contacto</h3>
-<p><a href="mailto:docudrivechilesoporte@gmail.com">docudrivechilesoporte@gmail.com</a></p>
+<header>
+  <div class="container navigation">
+    <a class="brand" href="index.html">
+      <img src="docudrive-icon.png" alt="">
+      DocuDrive Chile
+    </a>
+    <nav>
+      <a href="#funciones">Funciones</a>
+      <a href="#instalacion">Instalación</a>
+      <a href="privacy.html">Privacidad</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="badge">Disponible para Android</span>
+
+      <h1>Tu documentación<br>
+      <span>siempre al día.</span></h1>
+
+      <p>Organiza los documentos de tus vehículos,
+      consulta tus archivos y recibe recordatorios
+      antes de sus vencimientos.</p>
+
+      <a class="download"
+        href="https://github.com/jeffersonriosnava-blip/docudrive-chile-legal/releases/download/v1.0.0/DocuDrive-Chile-1.0.0.apk">
+        Descargar gratis para Android
+      </a>
+
+      <small>Versión 1.0.0 · APK 135 MB · Android 7.0+</small>
+    </div>
+
+    <div class="hero-logo">
+      <img src="docudrive-icon.png" alt="Logo oficial de DocuDrive Chile">
+    </div>
+  </div>
+</section>
+
+<main class="container">
+
+  <section id="funciones">
+    <h2>Todo lo que necesitas en un solo lugar</h2>
+    <p class="subtitle">Pensada para conductores particulares y repartidores.</p>
+
+    <div class="features">
+
+      <article>
+        <span class="feature-icon">🚗</span>
+        <h3>Mis vehículos</h3>
+        <p>Registra y administra tus vehículos con sus fotografías y datos.</p>
+      </article>
+
+      <article>
+        <span class="feature-icon">📄</span>
+        <h3>Documentos digitales</h3>
+        <p>Organiza tu SOAP, permiso de circulación, revisión técnica y otros documentos.</p>
+      </article>
+
+      <article>
+        <span class="feature-icon">🔔</span>
+        <h3>Recordatorios</h3>
+        <p>Recibe avisos antes de que tus documentos lleguen a su fecha de vencimiento.</p>
+      </article>
+
+      <article>
+        <span class="feature-icon">🪪</span>
+        <h3>Licencia de conducir</h3>
+        <p>Registra tu licencia y mantén controladas sus fechas importantes.</p>
+      </article>
+
+      <article>
+        <span class="feature-icon">📁</span>
+        <h3>Visor de documentos</h3>
+        <p>Consulta fotografías y archivos PDF directamente en la aplicación.</p>
+      </article>
+
+      <article>
+        <span class="feature-icon">🔒</span>
+        <h3>Privacidad</h3>
+        <p>Accede mediante tu cuenta personal y administra tus propios datos.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="instalacion" class="installation">
+    <h2>¿Cómo instalar DocuDrive Chile?</h2>
+
+    <ol>
+      <li>Descarga el APK desde esta página oficial.</li>
+      <li>Abre el archivo descargado en tu teléfono Android.</li>
+      <li>Si Android lo solicita, autoriza la instalación desde tu navegador.</li>
+      <li>Instala la aplicación y crea tu cuenta.</li>
+    </ol>
+
+    <p>Actualmente distribuimos la aplicación directamente mediante APK.
+    No es necesario desactivar Google Play Protect.</p>
+
+    <a class="download"
+      href="https://github.com/jeffersonriosnava-blip/docudrive-chile-legal/releases/download/v1.0.0/DocuDrive-Chile-1.0.0.apk">
+      Descargar DocuDrive Chile
+    </a>
+  </section>
 
 </main>
+
 <footer>
-<p>DocuDrive Chile · 2026</p>
-<a href="mailto:docudrivechilesoporte@gmail.com">docudrivechilesoporte@gmail.com</a>
+  <div class="container footer-content">
+    <h3>DocuDrive Chile</h3>
+    <p>Tu documentación siempre al día.</p>
+
+    <div class="footer-links">
+      <a href="privacy.html">Política de privacidad</a>
+      <a href="delete-account.html">Eliminar mi cuenta</a>
+      <a href="mailto:docudrivechilesoporte@gmail.com">Contactar con soporte</a>
+    </div>
+
+    <p>© 2026 DocuDrive Chile</p>
+  </div>
 </footer>
+
 </body>
 </html>
