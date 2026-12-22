@@ -1,0 +1,115 @@
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.75;
+}
+header {
+  background: #0f2547;
+  color: white;
+  padding: 36px 20px;
+  text-align: center;
+}
+header h1 { margin: 0; }
+header p { margin: 8px 0 0; }
+nav {
+  background: white;
+  padding: 16px;
+  text-align: center;
+  border-bottom: 1px solid #e2e8f0;
+}
+nav a {
+  display: inline-block;
+  margin: 6px 12px;
+  font-weight: bold;
+}
+main {
+  max-width: 850px;
+  margin: 30px auto;
+  background: white;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px #00000008;
+}
+h2, h3 { color: #0f2547; }
+a { color: #2563eb; overflow-wrap: anywhere; }
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  margin: 8px 0;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.notice {
+  background: #fff7ed;
+  border-left: 4px solid #ea580c;
+  padding: 16px;
+  border-radius: 6px;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #64748b;
+}
+@media (max-width: 600px) {
+  main { margin: 16px; padding: 22px; }
+  header { padding: 28px 16px; }
+}
+
+#delete-form {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 24px;
+  margin: 24px 0;
+}
+#delete-form label {
+  display: block;
+  font-weight: bold;
+  margin-top: 16px;
+}
+#delete-form input:not([type="checkbox"]) {
+  width: 100%;
+  padding: 13px;
+  margin: 6px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+}
+#delete-form input:focus {
+  outline: 2px solid #2563eb;
+}
+#delete-form .check-label {
+  font-size: 14px;
+  font-weight: normal;
+  margin: 6px 0;
+}
+#delete-form .notice {
+  margin-top: 18px;
+}
+#delete-button {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  margin-top: 20px;
+  background: #b91c1c;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+#delete-button:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+#result {
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+#result.error { color: #b91c1c; }
+#result.success { color: #15803d; }

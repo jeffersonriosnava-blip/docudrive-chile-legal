@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta http-equiv="Content-Security-Policy"
+content="default-src 'none'; script-src 'self';
+style-src 'self'; img-src 'self' data:;
+connect-src https://jvmkmavxhyydjbzvnoyl.supabase.co;
+base-uri 'none'; form-action 'none'; object-src 'none';">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eliminar cuenta | DocuDrive Chile</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<h1>DocuDrive Chile</h1>
+<p>Tu documentación siempre al día</p>
+</header>
+<nav>
+<a href="index.html">Inicio</a>
+<a href="privacy.html">Privacidad</a>
+<a href="delete-account.html">Eliminar cuenta</a>
+</nav>
+<main>
+
+<h2>Eliminar tu cuenta de DocuDrive Chile</h2>
+<p>Puedes solicitar la eliminación de tu cuenta y sus datos
+asociados, incluso si ya no tienes instalada la aplicación.</p>
+
+<h3>Opción 1: Desde la aplicación</h3>
+<ol>
+<li>Inicia sesión en DocuDrive Chile.</li>
+<li>Entra en Perfil.</li>
+<li>Selecciona Eliminar mi cuenta.</li>
+<li>Introduce tu contraseña y escribe ELIMINAR.</li>
+<li>Confirma la eliminación definitiva.</li>
+</ol>
+
+
+<h3>Opción 2: Eliminar desde esta página</h3>
+
+<p>No necesitas tener instalada la aplicación.
+Identifícate con los datos de tu cuenta.</p>
+
+<form id="delete-form" method="post" autocomplete="off">
+  <label for="email">Correo electrónico</label>
+  <input id="email" type="email"
+    autocomplete="username" required>
+
+  <label for="password">Contraseña</label>
+  <input id="password" type="password"
+    autocomplete="current-password" required>
+
+  <label class="check-label">
+    <input id="show-password" type="checkbox">
+    Mostrar contraseña
+  </label>
+
+  <label for="confirmation">
+    Escribe ELIMINAR para confirmar
+  </label>
+  <input id="confirmation" type="text"
+    autocomplete="off" spellcheck="false" required>
+
+  <div class="notice">
+    Esta acción es irreversible.
+    Se eliminará tu cuenta y sus datos asociados.
+  </div>
+
+  <button id="delete-button" type="submit" disabled>
+    Eliminar definitivamente
+  </button>
+
+  <p id="result" role="status" aria-live="polite"></p>
+</form>
+
+<h3>¿Necesitas ayuda?</h3>
+<p>Si no puedes acceder a tu cuenta, puedes solicitar
+asistencia mediante nuestro correo oficial.</p>
+
+<a class="button"
+href="mailto:docudrivechilesoporte@gmail.com?subject=Solicitud%20de%20eliminacion%20de%20cuenta">
+Contactar con soporte
+</a>
+
+<p>No envíes contraseñas ni documentos personales por correo.</p>
+
+<h3>Datos que se eliminarán</h3>
+<ul>
+<li>Cuenta de usuario.</li>
+<li>Vehículos registrados.</li>
+<li>Documentos y fotografías asociados.</li>
+<li>Datos asociados a los recordatorios.</li>
+</ul>
+
+<h3>Plazo de atención</h3>
+<p>La eliminación desde la aplicación o esta página
+se procesa automáticamente tras verificar tu identidad.
+Si no podemos confirmar la eliminación, contacta con soporte.</p>
+
+<p>Las solicitudes por correo se atenderán tras verificar
+la identidad del titular, conforme a los plazos legales
+aplicables.</p>
+
+<h3>Conservación residual</h3>
+<p>Algunos registros técnicos o copias de seguridad pueden
+conservarse temporalmente por razones de seguridad,
+recuperación u obligaciones legales aplicables.</p>
+
+<div class="notice">
+<strong>Importante:</strong> La eliminación de la cuenta
+es irreversible.
+</div>
+
+<h3>Contacto</h3>
+<p><a href="mailto:docudrivechilesoporte@gmail.com">docudrivechilesoporte@gmail.com</a></p>
+<p><a href="privacy.html">Consultar política de privacidad</a></p>
+
+</main>
+<footer>
+<p>DocuDrive Chile · 2026</p>
+<a href="mailto:docudrivechilesoporte@gmail.com">docudrivechilesoporte@gmail.com</a>
+</footer>
+<script type="module" src="delete-account.js"></script>
+</body>
+</html>

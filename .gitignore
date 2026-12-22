@@ -1,0 +1,5 @@
+
+*.bak
+.env
+.env.*
+.DS_Store
